@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practica 10 | Cloudflare Pages + D1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <p class="eyebrow">Practica 10</p>
+      <h1>Despliegue web moderno con Cloudflare Pages y Terraform</h1>
+      <p class="hero-copy">
+        Esta pagina estatica sirve como base para publicar tu proyecto en GitHub
+        y automatizar su infraestructura con Cloudflare.
+      </p>
+      <div class="hero-actions">
+        <a class="button primary" href="#stack">Ver stack</a>
+        <a class="button secondary" href="#about">Explorar</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="grid" id="stack">
+        <article class="card">
+          <span class="card-tag">Frontend</span>
+          <h2>HTML + CSS en la raiz</h2>
+          <p>
+            La aplicacion esta preparada para funcionar como sitio estatico y
+            publicarse directamente desde un repositorio publico.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="card-tag">Infraestructura</span>
+          <h2>Terraform modular</h2>
+          <p>
+            La arquitectura contempla un modulo para la aplicacion y otro para
+            la base de datos D1, facilitando la reutilizacion y el mantenimiento.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="card-tag">Cloud</span>
+          <h2>Cloudflare Pages + D1</h2>
+          <p>
+            Se integra el hosting del sitio y una base de datos serverless para
+            construir una solucion ligera y lista para escalar.
+          </p>
+        </article>
+      </section>
+
+      <section class="panel" id="about">
+        <div>
+          <p class="eyebrow">Objetivo</p>
+          <h2>Una base clara para desplegar rapido</h2>
+        </div>
+        <p>
+          Este proyecto demuestra como separar la aplicacion y la
+          infraestructura, mantener el codigo ordenado y llevarlo a produccion
+          mediante servicios administrados de Cloudflare.
+        </p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
